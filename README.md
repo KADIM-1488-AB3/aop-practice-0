@@ -1,4 +1,5 @@
-### ЛОБАТЮК ЄВГЕН ОЛЕКСАНДРОВИЧ Група: Б2G701ЗОН26;
+### ВИКОНАВ ЛОБАТЮК ЄВГЕН ОЛЕКСАНДРОВИЧ Група: Б2G701ЗОН26;
+##                                                      ##
 ### https://github.com/KADIM-1488-AB3
 ### https://leetcode.com/u/kadim-1488-ab3/
 ### https://www.hackerrank.com/profile/fr010v_kad1m
