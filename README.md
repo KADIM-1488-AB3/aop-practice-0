@@ -17,8 +17,6 @@ git version 2.50.1 (Apple Git-155)
   filter.lfs.smudge=git-lfs smudge -- %f
   user.name=KADIM-1488-AB3
   user.email=65884054+KADIM-1488-AB3@https://github.com
-  kadim@KADIM-MacBook-Pro-M5 ~ % git --version
-  git version 2.50.1 (Apple Git-155)
-
+  
 ### (.venv) kadim@KADIM-MacBook-Pro-M5 aop-practice-0 % python --version
 Python 3.15.2
