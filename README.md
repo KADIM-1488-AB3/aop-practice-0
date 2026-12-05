@@ -7,7 +7,7 @@
 ### https://www.hackerrank.com/profile/fr010v_kad1m
 
 ### kadim@KADIM-MacBook-Pro-M5 aop-practice-0 % git --version
-#git version 2.50.1 (Apple Git-155)
+git version 2.50.1 (Apple Git-155)
 
 ### kadim@KADIM-MacBook-Pro-M5 ~ % git config --global --list
 filter.lfs.process=git-lfs filter-process
